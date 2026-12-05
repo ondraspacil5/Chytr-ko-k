@@ -730,7 +730,7 @@
                     <button type="button" onclick="closeModal('api-key-modal')" class="text-stone-400 hover:text-stone-600 p-1">✕</button>
                 </div>
                 <p class="text-xs text-stone-600 leading-relaxed">
-                    Pokud aplikaci používáš v náhledu zde, klíč nemusíš zadávat. Po uložení do mobilu nebo zabalení do <strong>APK</strong> si sem jednorázově vlož bezplatný API klíč z <strong>aistudio.google.com</strong> (model <code>gemini-2.5-flash</code>). Klíč se uloží pouze lokálně v tvém telefonu.
+                    Pokud aplikaci používáš v náhledu zde, klíč nemusíš zadávat. Po uložení do mobilu nebo zabalení do <strong>APK</strong> si sem jednorázově vlož bezplatný API klíč z <strong>aistudio.google.com</strong> (model <code>gemini-flash-latest</code>). Klíč se uloží pouze lokálně v tvém telefonu.
                 </p>
                 <form onsubmit="saveUserApiKey(event)" class="space-y-3">
                     <div>
@@ -996,7 +996,7 @@
         const STORAGE_KEY = 'chytry_kosik_ai_v5';
         const DISLIKES_STORAGE_KEY = 'chytry_kosik_ai_dislikes_v5';
         const DEFAULT_API_KEY = ''; // V prostředí Canvas se doplní automaticky; na mobilu/APK lze nastavit vlastní klíč
-        const GEMINI_MODEL = 'gemini-2.5-flash';
+        const GEMINI_MODEL = 'gemini-flash-latest';
 
         const WEEKDAYS_SHORT = ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'];
         const WEEKDAYS_FULL  = ['Pondělí', 'Úterý', 'Středa', 'Čtvrtek', 'Pátek', 'Sobota', 'Neděle'];
@@ -3791,7 +3791,7 @@
         }
 
         // =========================================================================
-        // 11. GEMINI AI INTEGRACE (gemini-2.5-flash + VLASTNÍ API KLÍČ)
+        // 11. GEMINI AI INTEGRACE (gemini-flash-latest + VLASTNÍ API KLÍČ)
         // =========================================================================
 
         function openApiKeyModal() {
